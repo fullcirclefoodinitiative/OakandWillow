@@ -9,6 +9,7 @@ Research on the Canadian zero-waste brand at oakandwillow.store, for designing o
 | [process-guide.md](process-guide.md) | What makes each product family work: published ratios, temperatures, preservative and scent limits, common failures and fixes, testing, and Canadian labelling rules, each tied to a supplier or regulator source. |
 | [ingredient-glossary.md](ingredient-glossary.md) | Plain-English guide to every ingredient in the catalog: what it is, its job, typical amounts, which products use it, and safety notes. |
 | [us-compliance.md](us-compliance.md) | Which ingredients are allowed in the US and California, Washington's 2027 formaldehyde-releaser ban, MoCRA registration and labelling, bug-spray and toothpaste rules, and cleaner swaps. |
+| [margins.csv](margins.csv) and [best-sellers-and-margins.md](best-sellers-and-margins.md) | Estimated cost per unit, gross margin and margin after labour for 29 in-house products, best-seller signals from the site, and a ranked list of where to start. |
 | [brand-style-notes.md](brand-style-notes.md) | How the brand's range, scents, pricing, packaging and voice work, and where a new line could stand apart. |
 
 ## Notes on the data

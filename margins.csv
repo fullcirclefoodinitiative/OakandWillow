@@ -1,0 +1,30 @@
+product,retail_cad,retail_usd,unit,materials_usd,packaging_usd,packaging_assumed,cost_per_unit_usd,gross_margin_pct,labour_minutes_est,labour_cost_at_20hr,margin_after_labour_pct,ingredient_prices,best_seller_signals
+Solid Perfume,32.00,22.27,assumed 0.5 oz tin,0.25,0.60,tin + label,0.85,96,4,1.33,90,estimated,Highest price per gram
+Foaming Hand Wash Concentrate,13.00,9.05,small: 4 refills (~30 g),0.34,0.25,compostable bag + label,0.59,93,4,1.33,79,mixed sourced/estimated,"Best-sellers page and homepage, no tag"
+Pre-Wash Scalp Oil,15.50,10.78,2 oz dropper,0.48,0.80,amber dropper + label,1.28,88,3,1.00,79,estimated,
+Leave In Conditioner Concentrate,32.00,22.27,4 oz jar (~120 g),1.22,1.00,glass jar + lid + label,2.22,90,8,2.67,78,mixed sourced/estimated,Best-seller tag; highest price consumable
+Room Cleansing Spray,15.00,10.44,assumed 4 oz (~120 ml),0.43,1.00,4 oz mister + label,1.43,86,3,1.00,77,estimated,
+BUZZ OFF Outdoor Spray,15.00,10.44,assumed 4 oz,0.42,1.00,4 oz mister + label,1.42,86,3,1.00,77,estimated,Needs US pesticide rules (see us-compliance.md)
+Body Oil,15.00,10.44,60 ml dropper,0.80,0.80,amber dropper + label,1.60,85,3,1.00,75,estimated,
+Essential Oil (15 ml),11.00,7.65,15 ml vial,0.75,0.60,amber vial + label,1.35,82,2,0.67,74,estimated,Rebottled
+"Solid Shampoo (full, price est.)",20.00,13.92,95 g bar; price assumed same as seasonal bar,1.73,0.30,paper wrap + label,2.03,85,5,1.67,73,mixed sourced/estimated,Full-size price not visible; seasonal bar is C$20
+Dry Shampoo,19.00,13.22,6 oz jar (~170 g),1.22,1.00,glass jar + label,2.22,83,5,1.67,71,estimated,Best-seller tag; upsells C$20 powder sprayer
+Sugar Scrub,15.00,10.44,210 g jar,0.89,1.00,glass jar + label,1.89,82,4,1.33,69,mixed sourced/estimated,
+Solid Conditioner,20.00,13.92,80 g bar,2.42,0.30,paper wrap + label,2.72,80,5,1.67,68,mixed sourced/estimated,Best-seller tag; homepage; seasonal version
+Itch Relief Balm,10.00,6.96,assumed 1 oz tin,0.32,0.60,tin + label,0.92,87,4,1.33,68,estimated,Homepage
+Multi-purpose Spray Cleaning Tablets,10.00,6.96,4 tablets (~100 g),0.39,0.30,box + label,0.69,90,5,1.67,66,mixed sourced/estimated,Homepage
+Drop n' Mop Floor Powder,16.00,11.13,15 uses (~450 g),1.48,0.40,compostable bag + label,1.88,83,6,2.00,65,mixed sourced/estimated,
+Lip Butter,9.00,6.26,1 oz tin (~28 g),0.33,0.60,tin + label,0.93,85,4,1.33,64,mixed sourced/estimated,Best-seller tag; homepage
+Soap Bars,10.00,6.96,assumed ~100 g bar,0.90,0.25,wrap + label,1.15,84,4,1.33,64,estimated,New-arrival tag
+Solid Shampoo (sample),8.50,5.91,35 g sample bar,0.64,0.20,paper wrap + label,0.84,86,4,1.33,63,mixed sourced/estimated,Best-seller tag; homepage; seasonal version
+Eucalyptus Mint Shower Steamers,15.00,10.44,10 steamers (~250 g),1.22,0.30,box/bag + label,1.52,85,8,2.67,60,mixed sourced/estimated,
+Bath Salts,7.00,4.87,350 g bag,0.88,0.25,cellulose bag + label,1.13,77,3,1.00,56,mixed sourced/estimated,
+Body Butter,20.20,14.06,170 g jar,1.99,1.00,glass jar + label,2.99,79,10,3.33,55,mixed sourced/estimated,"Best-sellers page, no tag; whipping takes time"
+Solid Dish Soap,9.50,6.61,"8 oz block, refill (no ramekin)",1.27,0.30,wrap + label (ramekin version add ~$2),1.57,76,5,1.67,51,mixed sourced/estimated,Best-seller tag; homepage #1 product; refill option
+"Bath Bombs (single, assumed)",8.00,5.57,assumed 1 bomb ~140 g,0.45,0.30,shrink wrap + label,0.75,87,6,2.00,51,mixed sourced/estimated,Pack size not visible
+Dishwasher Detergent Powder,11.00,7.65,assumed ~500 g,1.54,0.40,compostable bag + label,1.94,75,6,2.00,49,mixed sourced/estimated,"Best-sellers page, no tag; size not stated"
+Toilet Cleaning Pods,8.50,5.91,25 pods (~250 g),0.95,0.25,compostable bag + label,1.20,80,6,2.00,46,mixed sourced/estimated,Best-seller tag; homepage; founding product; seasonal version
+Soy Candle,15.00,10.44,assumed 8 oz jar (~200 g wax),2.64,1.60,glass jar + wick + label + botanicals,4.24,59,8,2.67,34,mixed sourced/estimated,Seasonal version
+Laundry Powder,17.00,11.83,75 uses (~1.4 kg at 1.5 tbsp),5.37,0.40,compostable bag + label,5.77,51,8,2.67,29,mixed sourced/estimated,Best-seller tag; homepage; seasonal version
+Bees Wax Birthday Candles (12),12.00,8.35,12 dipped candles (~60 g),1.06,0.40,box + label,1.46,83,20,6.67,3,estimated,Hand dipping is slow
+Soap Buttons,16.00,11.13,300 buttons (~450 g),3.92,0.40,compostable bag + label,4.32,61,25,8.33,-14,estimated,Best-seller tag; very labour-heavy (300 tiny moulds)
