@@ -1,6 +1,6 @@
 # Selling in the US and California: ingredient rules and the basics
 
-This assumes you're making products in California and selling them there and online across the US. It's a research summary to help you plan. It is not legal advice, so for anything you're about to launch, check the current rule or ask a regulatory consultant.
+This covers federal rules, California and Washington, and Oregon (in its own section near the end). It assumes you're selling online across the US. It's a research summary to help you plan. It is not legal advice, so for anything you're about to launch, check the current rule or ask a regulatory consultant.
 
 Tags like **[U3]** point to the sources at the end. **[general]** means general regulatory knowledge that I didn't confirm on an official page for this note.
 
@@ -119,6 +119,74 @@ Tags like **[U3]** point to the sources at the end. **[general]** means general 
 | **Essential oils** generally | Yes | Yes | Track allergens for the California reporting [U5] and the coming FDA allergen labels [U3]. |
 
 Everything else in the glossary (the oils, butters, waxes, baking soda, citric acid, washing soda, Epsom salt, starches, clays, glycerin, panthenol, proteins, BTMS, cetyl alcohol, SCI, SLSA, synthetic mica, vitamin E, aloe) is common, legal and in line with a "clean" positioning.
+
+---
+
+## Oregon
+
+A research summary, not legal advice. Sources [O1]–[O7] are at the end of this file.
+
+### Product rules
+
+**Oregon Toxic-Free Cosmetics Act (SB 546, 2023): takes effect January 1, 2027** [O1][O2]
+- **Who it covers:** anyone who makes, sells or distributes a cosmetic for sale or use in Oregon. That includes Oregon makers and out-of-state shops shipping in [O1].
+- **What counts as a cosmetic:** products used for cleansing, beautifying or changing appearance. Soap, food, supplements and drugs are excluded [O1].
+- **Banned when intentionally added** [O1][O2]:
+  - ortho-phthalates
+  - PFAS
+  - **formaldehyde and formaldehyde-releasing agents**
+  - methylene glycol
+  - mercury
+  - triclosan
+  - m- and o-phenylenediamine
+  - lead at 10 ppm or more
+- **What this means for Germall Plus:** it releases formaldehyde, so it falls under this ban. Oregon's guidance doesn't name diazolidinyl urea individually; to confirm, email ToxicFreeCosmetics@oha.oregon.gov [O2]. **The starter line already uses Geogard ECT instead, which isn't a formaldehyde releaser.**
+- **Online ingredient lists:** manufacturers must list all chemical ingredients on each product's web page [O1].
+- **Online notice for High Priority Chemicals:** if a product contains one of these at or above set levels (intentionally added, or a contaminant at 100 ppm or more), you must post an online notice [O2]. The details are still being written into state rules [O1][O2].
+- **Next step:** check the current Oregon High Priority Chemical list against your ingredients once the rules are final.
+
+**Oregon Toxic-Free Kids Act** [O3]
+- Applies only to products made or marketed for **children under 12**, including children's cosmetics.
+- Manufacturers with under **$5 million** in worldwide gross sales are exempt from all of its requirements.
+- It won't apply to you unless you make kids' products and grow past that size.
+
+**Bug spray (Oregon Dept. of Agriculture)** [O4]
+- Oregon requires every "minimum risk" (25(b)) pesticide, such as a natural bug spray, to be **registered with the Oregon Department of Agriculture before sale, and renewed every year**. There is an application fee.
+- **Label must include:** an ingredient statement with active ingredient percentages, "Keep Out of Reach of Children", first aid, directions naming the specific pests, and the 25(b) exemption statement.
+- **Claims Oregon rejects:** vague claims like "repels bugs", "non-toxic" or "chemical-free", and any disease claims [O4].
+- This comes on top of the federal ingredient limits above (no lavender oil as an active ingredient).
+
+**Cleaning products** (toilet pods, powders, sprays)
+- I found no Oregon-specific ingredient ban or reporting rule for these. Federal household-chemical labelling still applies (see above).
+- The Toxic-Free Cosmetics Act excludes soap and covers only cosmetics [O1].
+
+### Running the business in Oregon
+
+| Topic | What applies |
+|---|---|
+| **Business name** | Register an assumed business name with the Oregon Secretary of State if you sell under a name that isn't your own legal name [O5]. Forming an LLC is a separate filing with the same office. |
+| **Sales tax** | Oregon has no state sales tax. Shipping to other states may create a duty to collect their sales tax once you pass each state's remote-seller threshold (California's is $500,000 a year) [general]. Marketplaces like Etsy and Amazon usually collect it for you. |
+| **Corporate Activity Tax** | Doesn't apply at your size. You only register once Oregon sales reach $750,000 a year, and only pay above $1 million ($250 plus 0.57% of the amount over $1 million). This applies to sole proprietors too [O6]. |
+| **Portland and Multnomah County** | If you work from Portland or Multnomah County, register with the Portland Revenue Division within 60 days of starting [O7]. File every year to claim the small-business exemptions: City business tax is exempt under $75,000 in gross receipts for 2026 and $100,000 from 2027; County business tax is exempt under $100,000 [O7]. Other cities have their own business licences. |
+| **Making products at home** | I found no Oregon state licence for making cosmetics or cleaning products in a home kitchen. Oregon's cottage-food and home-kitchen licences cover food only [general]. Federal MoCRA duties still apply (see above). Check your city's home-occupation zoning rules [general]. |
+| **Insurance** | Product liability insurance isn't required by the state, but most markets and wholesale buyers ask for it [general]. |
+
+### Oregon checklist
+1. Register your business name with the Secretary of State, and your local business licence if your city needs one.
+2. Keep formaldehyde releasers out of every product (done with Geogard ECT), and avoid phthalate-containing fragrance oils. Ask suppliers for phthalate-free statements.
+3. Put the full ingredient list on each product web page.
+4. Watch for Oregon's final Toxic-Free Cosmetics rules on High Priority Chemical notices before January 1, 2027.
+5. Don't sell a bug spray with repellent claims until it's registered with the Oregon Department of Agriculture, or sell it as a body mist with no bug claims.
+
+### Oregon sources
+- **[O1]** Oregon Health Authority, Toxic-Free Cosmetics Act page: https://www.oregon.gov/oha/ph/healthyenvironments/healthyneighborhoods/toxicsubstances/pages/toxic-free-cosmetic-act.aspx
+- **[O2]** OHA, "Cosmetic product manufacturers & Oregon TFC Act" (PDF): https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/HEALTHYNEIGHBORHOODS/TOXICSUBSTANCES/Documents/Cosmetic%20product%20manufacturers%20%26%20Oregon%20TFC%20Act_final.pdf
+- **[O3]** OHA, Toxic-Free Kids FAQ: https://www.oregon.gov/oha/ph/healthyenvironments/healthyneighborhoods/toxicsubstances/pages/toxic-free-kids-faq.aspx
+- **[O4]** Oregon Dept. of Agriculture, "Registration of 25(b) pesticides" (PDF): https://www.oregon.gov/oda/Documents/Publications/PesticidesPARC/RegistrationOf25bPesticides.pdf
+- **[O5]** Oregon Secretary of State, assumed business name registration: https://sos.oregon.gov/business/Pages/obr-assumed-business-name-registration.aspx
+- **[O6]** Oregon Dept. of Revenue, Corporate Activity Tax: https://www.oregon.gov/dor/programs/businesses/Pages/Corporate-Activity-Tax.aspx
+- **[O7]** City of Portland Revenue Division, business tax: https://www.portland.gov/revenue/business-tax
+
 
 ## Still to confirm
 
