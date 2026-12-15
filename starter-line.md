@@ -1,225 +1,301 @@
-# Starter line: 5 products from 14 ingredients
+# Starter line: 5 products, every original ingredient kept
 
-These five products share most of their ingredients, so one shopping list covers all of them. The picks are based on the brand's best-seller tags, the margins in [best-sellers-and-margins.md](best-sellers-and-margins.md), and a clean-brand angle:
+**Rule for this file:** each recipe uses every ingredient on the brand's own list for that product (see `catalog.csv`), and nothing is removed. The one exception is the preservative: Germall Plus is replaced with Geogard ECT, at Emma's request. I've also set the amounts so the ingredients run in the same order the brand lists them. Under the labelling rules, anything above 1% has to appear from most to least. Ingredients at 1% or less, plus fragrance and colour, may appear in any order at the end [S8].
 
-1. **Shampoo bar**: a tagged best seller with roughly 70% margin
-2. **Conditioner bar**: a tagged best seller with roughly 70% margin
-3. **Foaming hand-wash concentrate**: the best margin in the cleaning range, and it brings repeat refill orders
-4. **Dry shampoo**: a tagged best seller and the simplest recipe
-5. **Toilet pods**: the brand's founding best seller and an easy first purchase for new customers. It's a lower margin, but almost every ingredient is already on the list.
+The five products were picked using the brand's best-seller tags and the margins in [best-sellers-and-margins.md](best-sellers-and-margins.md):
 
-**Why not the leave-in conditioner yet:** it contains water, so it needs a full preservative system and stability testing before you can sell it. It's a good phase-2 product, because it would reuse BTMS-50, cetyl alcohol, panthenol and the preservative from this list.
+1. Shampoo bar
+2. Conditioner bar
+3. Foaming hand-wash concentrate
+4. Dry shampoo
+5. Toilet pods
 
-**How the recipes were simplified:**
-- I removed mica, silk, oat protein, mango butter, glycerin and arrowroot, so the line uses fewer ingredients.
-- Germall Plus is replaced with Geogard ECT (see the preservative research below).
-- All five products are free of formaldehyde releasers, sulfates (SLS and SLES), parabens, palm-derived soap and silicones.
-- Two signature scents (lavender and sweet orange) plus unscented cover everything.
-
-Tags like **[S3]** and **[G7]** point to sources in `process-guide.md` and `ingredient-glossary.md`. New sources are **[P1]–[P4]** at the end.
+Source tags such as [S7] or [G7] point to `process-guide.md` and `ingredient-glossary.md`. Tags [P1] to [P4] are listed at the end of this file.
 
 ---
 
 ## Shared-ingredient matrix
 
-| Ingredient | Shampoo bar | Conditioner bar | Hand wash | Dry shampoo | Toilet pods | Products |
-|---|---|---|---|---|---|---|
-| Baking soda | | | ✓ | | ✓ | 2 |
-| Citric acid | | | ✓ | | ✓ | 2 |
-| Cornstarch | | | ✓ | ✓ | ✓ | 3 |
-| Kaolin clay | | | | ✓ | | 1 |
-| SCI (sodium cocoyl isethionate) | ✓ | | ✓ | | | 2 |
-| SLSA (sodium lauryl sulfoacetate) | ✓ | | ✓ | | | 2 |
-| Cocamidopropyl betaine (CAPB) | ✓ | | ✓ | | | 2 |
-| BTMS-50 | ✓ | ✓ | | | | 2 |
-| Cetyl alcohol | ✓ | ✓ | | | | 2 |
-| Coconut oil | ✓ | ✓ | | | | 2 |
-| Panthenol | ✓ | ✓ | | | | 2 |
-| Geogard ECT (preservative) | ✓ | ✓ | | | | 2 |
-| Lavender essential oil | ✓ | ✓ | | ✓ | ✓ | 4 |
-| Sweet orange essential oil | ✓ | ✓ | | ✓ | ✓ | 4 |
+| Ingredient (as on their lists) | Shampoo bar | Conditioner bar | Hand wash | Dry shampoo | Toilet pods |
+|---|---|---|---|---|---|
+| Sodium cocoyl isethionate (SCI) | ✓ | | ✓ | | |
+| Sodium lauryl sulfoacetate (SLSA) | | | ✓ | | |
+| Cocamidopropyl betaine (CAPB) | ✓ | | ✓ | | |
+| BTMS-50 | ✓ | ✓ | | | |
+| Cetyl alcohol | ✓ | ✓ | | | |
+| Coconut oil | ✓ | ✓ | | | |
+| Mango butter | | ✓ | | | |
+| Grapeseed oil | | ✓ | | | |
+| Silk amino acids / silk protein | ✓ | ✓ | | | |
+| Panthenol (D / DL-panthenol) | ✓ | ✓ | | | |
+| Hydrolyzed oat protein | ✓ | | | | |
+| Geogard ECT (in place of their Germall Plus) | ✓ | ✓ | | | |
+| Mica (artificial) | ✓ | ✓ | | | |
+| Vegetable glycerine | | | ✓ | | |
+| Sodium bicarbonate (baking soda) | | | ✓ | | ✓ |
+| Citric acid | | | ✓ | | ✓ |
+| Cornstarch | | | ✓ | ✓ | ✓ |
+| Arrowroot powder | | | | ✓ | |
+| Kaolin clay | | | | ✓ | |
+| Water | | | | | ✓ |
+| Essential oils | ✓ | ✓ | (customer adds) | ✓ | ✓ |
 
-Only one ingredient, kaolin clay, is used by a single product.
+That's 20 ingredients plus the scent oils. Twelve of them are shared by two or more products. Eight are only in one product: SLSA, mango butter, grapeseed oil, oat protein, glycerine, arrowroot, kaolin and water.
 
 ---
 
-## Final recipes (percent by weight)
+## Final recipes (percent by weight, in their list order)
 
 ### 1. Shampoo bar (95 g)
+**Their list:** Sodium Cocoyl Isethionate, BTMS 50, Cetyl Alcohol, Cocamidapropyl Betaine, Silk Amino Acid, Panthenol D, Hydrolyzed Oat Protein, coconut oil, Germall Plus, Essential Oils, Mica
+
 | Ingredient | % | Per bar |
 |---|---|---|
-| SCI | 40 | 38 g |
-| SLSA | 25 | 23.75 g |
-| CAPB | 20 | 19 g |
-| BTMS-50 | 5 | 4.75 g |
-| Cetyl alcohol | 4 | 3.8 g |
-| Coconut oil | 2 | 1.9 g |
-| Panthenol | 1.5 | 1.4 g |
-| Geogard ECT | 1 | 0.95 g |
-| Essential oil | 1.5 | 1.4 g |
+| SCI | 59.5 | 56.5 g |
+| BTMS-50 | 13 | 12.35 g |
+| Cetyl alcohol | 11 | 10.45 g |
+| CAPB | 10 | 9.5 g |
+| Silk amino acids | 1 | 0.95 g |
+| Panthenol | 1 | 0.95 g |
+| Hydrolyzed oat protein | 1 | 0.95 g |
+| Coconut oil | 1 | 0.95 g |
+| Geogard ECT (replaces Germall Plus) | 1 | 0.95 g |
+| Essential oil | 1 | 0.95 g |
+| Mica | 0.5 | 0.48 g |
 
-**Where these levels come from:**
-- The structure follows the Lotioncrafter supplier formula: about 65% solid cleansers, 20% betaine, about 5% conditioner, 1% fragrance and 1% preservative [S7].
-- SLSA in solid products can go up to 70% [G7].
+**Why these amounts:** their order puts BTMS and cetyl alcohol above the betaine. So this bar is more conditioning and uses less betaine (10%) than the supplier formula's 20% [S7].
+
+**Possible adjustments:**
+- If it crumbles, raise the CAPB toward 15% and lower the SCI by the same amount.
+- The ingredient order only stays the same while the CAPB stays below the cetyl alcohol.
 
 **Method:**
-1. Melt the BTMS-50, cetyl alcohol and coconut oil together at about 70–75 °C.
-2. Mix the SCI and SLSA into the betaine by hand, wearing gloves and a mask [S7].
-3. Work the melted conditioners into the surfactant dough.
-4. Cool the dough to 50 °C or below, then knead in the panthenol, Geogard ECT and essential oil.
-5. Press into moulds, freeze for 1–2 hours, unmould, and leave out overnight to harden [S7].
-
-**pH:** test a 10% solution of the bar in water and aim for about 5–6. If it's high, adjust with a little citric acid solution [S7].
+1. Melt the BTMS-50, cetyl alcohol and coconut oil at about 70–75 °C.
+2. Work the SCI and CAPB into a dough [S7]. Wear gloves and a mask.
+3. Cool to 50 °C or below, then add the silk, panthenol, oat protein, Geogard ECT, essential oil and mica.
+4. Press into moulds, freeze for 1–2 hours, then leave out overnight to harden [S7].
 
 ### 2. Conditioner bar (80 g)
+**Their list:** BTMS 50, cetyl alcohol, mango butter, coconut oil, grapeseed oil, silk protein, DL-panthenol, Germall Plus, essential oil, artificial mica
+
 | Ingredient | % | Per bar |
 |---|---|---|
-| BTMS-50 | 55 | 44 g |
-| Cetyl alcohol | 25 | 20 g |
-| Coconut oil | 14 | 11.2 g |
-| Panthenol | 2 | 1.6 g |
-| Geogard ECT | 1 | 0.8 g |
-| Essential oil | 3 | 2.4 g |
+| BTMS-50 | 49.5 | 39.6 g |
+| Cetyl alcohol | 20 | 16 g |
+| Mango butter | 11 | 8.8 g |
+| Coconut oil | 8 | 6.4 g |
+| Grapeseed oil | 6 | 4.8 g |
+| Silk amino acids | 1 | 0.8 g |
+| Panthenol | 1 | 0.8 g |
+| Geogard ECT (replaces Germall Plus) | 1 | 0.8 g |
+| Essential oil | 2 | 1.6 g |
+| Mica | 0.5 | 0.4 g |
 
 **Method:**
-1. Melt the BTMS-50, cetyl alcohol and coconut oil at about 75 °C.
-2. Cool to 50 °C or below, then stir in the panthenol, preservative and essential oil.
-3. Pour into moulds and chill.
-
-**Notes:**
-- Target pH is 4.0–5.0 [S4].
-- Don't push the cetyl alcohol higher, or the bar turns waxy and draggy [S4].
-- Essential oil at 3% sits inside the 2–4% rinse-off range [S5].
+1. Melt the BTMS-50, cetyl alcohol, butter and oils at about 75 °C.
+2. Cool to 50 °C or below, then add the silk, panthenol, Geogard ECT, essential oil and mica.
+3. Pour into moulds and chill. Target pH is 4–5 [S4].
 
 ### 3. Foaming hand-wash concentrate (30 g pouch, makes 4 × 500 ml)
+**Their list:** Sodium cocoyl isethionate, Sodium lauryl sulfoacetate (SLSA), Sodium bicarbonate, Citric acid, Cornstarch, Cocamidopropyl betaine, Vegetable glycerine
+
 | Ingredient | % |
 |---|---|
 | SCI | 35 |
 | SLSA | 25 |
 | Baking soda | 15 |
-| Cornstarch | 10 |
-| Citric acid | 5 |
-| CAPB | 10 |
-
-**Method:** wear a mask. Mix the powders, rub the betaine through them until evenly crumbly, then spread out to dry for a day.
-
-**To use:** 7 g (1/2 tbsp) per 500 ml foaming dispenser of warm water. Let it dissolve, shake, and add scent if you like.
-
-**Shelf life:** the powder is dry and stable. Once customers add water, they've made an unpreserved liquid soap. The label should say to use boiled-and-cooled water and use it up within about 4 weeks (maker convention; the brand doesn't preserve its concentrate either).
-
-### 4. Dry shampoo (6 oz jar, 170 g)
-| Ingredient | % |
-|---|---|
-| Cornstarch | 64.5 |
-| Kaolin clay | 35 |
-| Essential oil | 0.5 (leave-on, face and scalp area: 0.5–1.2% [S5]) |
-
-**Method:** sift the starch and clay together. Drop the oil onto a spoonful of the powder, rub it through, then blend that back into the rest. Leave it unscented, or add 1–3 tbsp cocoa powder per 100 g for brunettes. The brand uses arrowroot; you can swap some of the cornstarch for it later.
-
-**Sell with:** a powder sprayer or brush as an add-on.
-
-### 5. Toilet pods (25 pods, about 250 g)
-| Ingredient | % |
-|---|---|
-| Baking soda | 64 |
-| Citric acid | 32 (2:1 ratio [S2]) |
-| Cornstarch | 2 |
-| Essential oil | 2 |
+| Citric acid | 9 |
+| Cornstarch | 7 |
+| CAPB | 6 |
+| Vegetable glycerine | 3 |
 
 **Method:**
-1. Sift the dry ingredients and add the oil.
-2. Mist lightly with water or witch hazel until the mix holds like wet sand [S2].
-3. Pack firmly into a mini silicone mould.
-4. Dry for 24 hours and store airtight.
+1. Wear a mask.
+2. Mix the powders.
+3. Rub the CAPB and glycerine through until it looks evenly crumbly.
+4. Spread out to dry for a day.
 
-A multi-cavity mould saves the most labour here.
+**To use:** 7 g per 500 ml foaming dispenser. Sell it unscented, as the brand does, and let customers add 8–20 drops of their own oil. Your scent vials make an easy add-on sale. Once water is added it's an unpreserved liquid, so tell customers to use it within about 4 weeks.
+
+### 4. Dry shampoo (6 oz jar, 170 g)
+**Their list:** Arrowroot Powder, Kaolin Clay, Cornstarch, Essential Oil (scented variants only)
+
+| Ingredient | % |
+|---|---|
+| Arrowroot powder | 50 |
+| Kaolin clay | 25 |
+| Cornstarch | 24.5 |
+| Essential oil | 0.5 (unscented version: add the 0.5% to the cornstarch) |
+
+**Method:** sift the powders together. Rub the oil into a spoonful of powder first, then blend that through the rest.
+
+### 5. Toilet pods (25 pods, about 250 g)
+**Their list:** Sodium Bicarbonate, Citric Acid, Corn Starch, Water, Pure Grade Essential Oils
+
+| Ingredient | % |
+|---|---|
+| Baking soda | 63 |
+| Citric acid | 31.5 (the standard 2:1 fizz ratio [S2]) |
+| Cornstarch | 2.5 |
+| Water (misted on, mostly evaporates) | 1.5 |
+| Essential oil | 1.5 |
+
+**Method:**
+1. Sift the powders and add the oil.
+2. Mist with water until the mix holds like wet sand.
+3. Pack into a mini silicone mould and dry for 24 hours.
+4. Store airtight.
 
 ---
 
-## The preservative question: what replaces Germall Plus
+## Preservative: Geogard ECT in place of Germall Plus
 
-**Do the bars need a preservative at all?** The shampoo and conditioner bars are made without water, but customers use them in the shower and they get wet over and over. A natural-skincare formulation school recommends preserving shampoo, conditioner and cleansing bars for exactly that reason. Lip balms and body butters that stay dry don't need one, and neither does cold-process soap, because of its high pH [P1]. The powders (hand wash, dry shampoo, pods) stay dry until used, so they're low risk.
+**What's in the recipes:** Geogard ECT (benzyl alcohol, salicylic acid, glycerin, sorbic acid) at 1% in both bars. It's used at 0.6–1.0% and works from pH 3 to 8. It meets the Ecocert and COSMOS natural standards, and its ingredients are approved for use in the US, EU and Japan at that level [P2]. A 2 oz bottle costs $8.73 [P3].
 
-**What I chose: Geogard ECT** (benzyl alcohol, salicylic acid, glycerin, sorbic acid)
-- Broad-spectrum, and works from pH 3 to 8 [P2].
-- Used at 0.6–1.0% [P2].
-- Meets the COSMOS and Ecocert natural standards [P2].
-- Its ingredients are approved for use in the US, EU and Japan at the recommended level [P2].
-- It is not a formaldehyde releaser, so it's fine under Washington's 2027 ban (see `us-compliance.md`).
-- One preservative covers both bars.
-- Cost: about $8.73 for 2 oz [P3], roughly $0.01–0.02 per bar.
+**Why the bars need a preservative at all:** they contain no water, but they get wet in the shower again and again. A natural-skincare formulation school recommends preserving shampoo and conditioner bars for exactly that reason. Bars that stay dry, like lip balm and body butter, don't need one [P1].
 
-**Other options I looked at** [P1][P4]
+**What changes compared with their formula**
 
-| Option | What it is | Fit for this line |
+| | Their Germall Plus | Your Geogard ECT |
 |---|---|---|
-| Geogard 221 | Dehydroacetic acid + benzyl alcohol. Dissolves in oil and works across a wide pH range [P1]. | A good alternative for the conditioner bar. |
-| Geogard Ultra | Gluconolactone + sodium benzoate. A water-soluble powder that can be mixed into powdered ingredients [P1]. | A good fit for the shampoo bar. Gentle enough for leave-on products [P4]. |
-| Potassium sorbate + sodium benzoate | Food-grade, and works only at low pH [P4] | Mainly fights mould and yeast, so it needs pairing. Better suited to the future leave-in. |
-| Leucidal Liquid | A radish ferment | Works against bacteria but usually needs a second preservative [P4]. |
-| Essential oils, rosemary extract, vitamin E | Not preservatives | Vitamin E is only an antioxidant, and essential oils give only mild support [P4]. Don't rely on them. |
+| Formaldehyde releaser | Yes [G2] | No |
+| Washington State | Banned from Jan 1, 2027 [U8] | Allowed |
+| Use rate | 0.1–0.5% [G2] | 0.6–1.0% [P2]. Recipes take the extra 0.5% from the main ingredient, so their ingredient order is unchanged. |
+| Label | "Diazolidinyl Urea, Iodopropynyl Butylcarbamate" | "Benzyl Alcohol, Salicylic Acid, Glycerin, Sorbic Acid" |
+| Watch-outs | — | Benzyl alcohol has a faint scent. I couldn't check whether it has to be listed as a fragrance allergen. |
 
-**Before selling:** any preservative choice should be checked with a challenge test, a lab test that adds microbes to the product to see whether the preservative copes. That's the professional standard, especially once you add the leave-in.
+**Before you sell:** have a lab run a challenge test, where they add microbes to the product to check the preservative copes. It's the professional standard for any preservative.
 
 ---
 
-## One shopping list for the first run
+## Scent line plan
 
-The first run is 30 of each product (150 units) with 10% extra for test batches. Ingredient amounts come from the recipes above.
+### Their approach
+- **Four core scents in pure essential oils:**
+  - Orange
+  - Lemon
+  - Eucalyptus mint (eucalyptus plus peppermint)
+  - Lavender
+- **Unscented** on nearly every product.
+- **Seasonal "Limited Edition" scents,** about four per season, made with phthalate-free fragrance oils. They are applied to most of the range and priced about C$1–2 higher. Examples:
+  - Fall 2026: Apple Harvest, Vanilla Buttercream, Pomegranate Marshmallow, Oaktober Leaves
+  - Winter 2026: Frosted Blackberry, Toasted Marshmallow, Sugarplum Forest, Black Cherry
+- Some products stay in one scent only. For example, their shower steamers are eucalyptus mint only.
+
+### Oils each core scent needs
+| Scent | Essential oils | Notes |
+|---|---|---|
+| Orange | Sweet orange (Citrus sinensis) | Cheap and cheerful. Sweet orange is not a sun-sensitising citrus [general]. |
+| Lemon | Lemon (Citrus limon) | Cold-pressed lemon can cause sun sensitivity on skin [general]. Use steam-distilled lemon in leave-on products, or keep lemon to rinse-off and cleaning products. |
+| Eucalyptus mint | Eucalyptus globulus + peppermint (Mentha piperita), about 60:40 | Strong and cooling. Keep it low in leave-on products. Not for use on young children's faces [general]. |
+| Lavender | Lavender 40/42 (a standardised blend) or Bulgarian | The most expensive core oil, but the best seller in most lines [general]. |
+
+### Use rates by product (within skin-safety ranges)
+| Product | Type | Scent rate in recipe | Safe range |
+|---|---|---|---|
+| Shampoo bar | Rinse-off | 1% (supplier bar uses 1% [S7]) | 2–4% for rinse-off [S5]; can go up to 2% for a stronger scent |
+| Conditioner bar | Rinse-off | 2% | 2–4% [S5] |
+| Dry shampoo | Leave-on, scalp | 0.5% | 0.5–1.2% (face and sensitive-area range) [S5] |
+| Hand-wash concentrate | n/a | Sold unscented | Customer adds 8–20 drops per 500 ml |
+| Toilet pods | Not for skin | 1.5% | No skin limit, but strong vapour; keep it moderate |
+
+### Cost of scenting
+**Starter bottles** (16 oz each, Bulk Apothecary):
+
+| Oil | Price |
+|---|---|
+| Lavender 40/42 | $43.58 |
+| Sweet orange | $22.20 |
+| Eucalyptus globulus | $22.58 |
+| Peppermint (piperita) | $37.88 |
+| Lemon | about $20 (estimate) |
+| **Total** | **about $146** |
+
+The first run needs only about 240 g of oil in total, so these bottles last several runs.
+
+**Extra cost per unit, by scent** (lavender is the dearest, lemon the cheapest):
+
+| Product | Extra cost per unit |
+|---|---|
+| Shampoo bar | $0.05–0.09 |
+| Conditioner bar | $0.08–0.15 |
+| Dry shampoo | $0.04–0.08 |
+| Toilet pods (25) | $0.17–0.36 |
+
+Scent is a very small part of the cost.
+
+### How many scent SKUs at launch
+Five products in four scents plus unscented would be **25 SKUs**. That's too many to stock and photograph at the start. Here's a 13-SKU launch:
+
+| Product | Launch scents | SKUs |
+|---|---|---|
+| Shampoo bar | Lavender, Orange, Eucalyptus mint, Unscented | 4 |
+| Conditioner bar | Lavender, Orange, Eucalyptus mint, Unscented | 4 |
+| Dry shampoo | Lavender, Unscented | 2 |
+| Hand-wash concentrate | Unscented | 1 |
+| Toilet pods | Lemon, Eucalyptus mint | 2 |
+| **Total** | | **13** |
+
+Lemon starts in the toilet pods, a cleaning product where the sun-sensitivity issue doesn't apply, and can be added to the bars later. Matching shampoo and conditioner scents lets you sell them as pairs.
+
+### Seasonal scents later
+- Add seasonal scents once the core line is selling, for example after about 3 months.
+- Start with 1–2 seasonal scents on just the bars and pods.
+- Buy **phthalate-free fragrance oils** that come with an IFRA certificate showing the safe level for rinse-off and leave-on products, plus allergen data. That data feeds your labels and the California fragrance reporting (see `us-compliance.md`).
+- Vanilla-type fragrance oils can turn products brown.
+
+---
+
+## Shopping list for the first run
+
+The first run is 30 of each product, with 10% extra for test batches.
 
 | Ingredient | Needed | Buy | Packs | Cost (USD) | Supplier |
 |---|---|---|---|---|---|
-| Baking soda | 5.4 kg | 50 lb bag | 1 | $36.00 | Bulk Apothecary |
+| Baking soda | 5.3 kg | 50 lb | 1 | $36.00 | Bulk Apothecary |
 | Citric acid | 2.7 kg | 8 lb | 1 | $20.80 | Bulk Apothecary |
-| Cornstarch | 3.9 kg | 4 lb bag | 3 | ~$18.00 | Grocery or Costco (estimate) |
-| Kaolin clay | 2.0 kg | 5 lb | 1 | $11.80 | Bulk Apothecary |
-| SCI | 1.6 kg | 8 lb | 1 | $56.00 | Bulk Apothecary |
-| SLSA | 1.0 kg | 2 lb | 2 | ~$60.00 | Lotioncrafter or Making Cosmetics (price estimate) |
-| CAPB | 0.7 kg | 8 lb | 1 | $34.24 | Bulk Apothecary |
-| BTMS-50 | 1.6 kg | 5 lb | 1 | $88.59 | Wholesale Supplies Plus |
-| Cetyl alcohol | 0.8 kg | 2 lb | 1 | ~$24.00 | Small-size supplier (estimate). Bulk Apothecary only sells 50 lb, at $166.50. |
-| Coconut oil (76°) | 0.4 kg | 7 lb | 1 | $22.75 | Bulk Apothecary |
-| Panthenol | 0.1 kg | 1 lb | 1 | $28.41 | Bulk Apothecary |
-| Geogard ECT | 0.06 kg | 2 oz | 2 | $17.46 | Formulator Sample Shop |
-| Lavender oil (40/42) + sweet orange oil | 0.32 kg | 16 oz of each | 1 + 1 | $65.78 | Bulk Apothecary |
-| **Ingredients total** | | | | **≈ $484** | Plus shipping |
+| Cornstarch | 1.7 kg | 4 lb bag | 1 | ~$6.00 | Grocery (estimate) |
+| Arrowroot powder | 2.8 kg | 5 lb | 2 | ~$60.00 | e.g. Frontier Co-op or Mountain Rose (estimate) |
+| Kaolin clay | 1.4 kg | 5 lb | 1 | $11.80 | Bulk Apothecary |
+| SCI | 2.2 kg | 8 lb | 1 | $56.00 | Bulk Apothecary |
+| SLSA | 0.25 kg | 1 lb | 1 | ~$15.00 | e.g. Lotioncrafter or Making Cosmetics (estimate) |
+| CAPB | 0.4 kg | 8 lb | 1 | $34.24 | Bulk Apothecary |
+| BTMS-50 | 1.7 kg | 5 lb | 1 | $88.59 | Wholesale Supplies Plus |
+| Cetyl alcohol | 0.9 kg | 2 lb | 1 | ~$24.00 | Small-size supplier (estimate; Bulk Apothecary only sells 50 lb for $166.50) |
+| Coconut oil | 0.25 kg | 7 lb | 1 | $22.75 | Bulk Apothecary |
+| Mango butter | 0.29 kg | 15 oz | 1 | $13.49 | Bulk Apothecary |
+| Grapeseed oil | 0.16 kg | 1 lb | 1 | ~$8.00 | (estimate) |
+| Silk amino acids | 58 g | 2 oz | 2 | ~$20.00 | e.g. Lotioncrafter or Making Cosmetics (estimate) |
+| Hydrolyzed oat protein | 31 g | 2 oz | 1 | ~$10.00 | e.g. Lotioncrafter or Making Cosmetics (estimate) |
+| Panthenol | 58 g | 1 lb | 1 | $28.41 | Bulk Apothecary |
+| Vegetable glycerine | 30 g | 1 lb | 1 | ~$6.00 | (estimate) |
+| Geogard ECT | 58 g | 2 oz | 2 | $17.46 | Formulator Sample Shop |
+| Synthetic mica | 29 g | 4 × 1 oz colours | 1 | ~$24.00 | e.g. Bramble Berry or Nurture Soap (estimate) |
+| Essential oils (5 core oils) | 0.24 kg | 16 oz each | 5 | ~$146.00 | Bulk Apothecary (lemon price estimated) |
+| **Ingredients total** | | | | **≈ $648** | Plus shipping |
 
-Prices are the supplier list prices I checked in Dec 2026, except the three marked "estimate". The smallest sensible pack sizes are shown, and most of these packs will last well beyond the first run, especially the baking soda, SCI, BTMS-50, CAPB and coconut oil.
+Restoring all the original ingredients and adding the five core oils raises the ingredient bill from about $484 to about $648. Most of these packs will last well beyond the first run.
 
-**Other start-up costs (my estimates, not quotes)**
+**Other start-up costs** are unchanged from the earlier estimate: about $330–400 for equipment, safety gear and packaging. That makes **about $980–1,050 to launch**, before shipping, insurance and any lab testing.
 
-| Item | Approx. |
+**Ingredient cost per unit (average scent):**
+
+| Product | Cost per unit |
 |---|---|
-| Digital scale (0.1 g) and kitchen scale | $40 |
-| Stick blender, double boiler and stainless pots used only for this | $70 |
-| Silicone moulds (bars and mini pods) | $50 |
-| Safety gear: N95 masks, nitrile gloves, goggles | $35 |
-| pH strips or a pH meter | $15–40 |
-| Packaging for 150 units: paper bar wraps or boxes, kraft pouches, 30 glass jars, labels | $120–160 |
-| **Equipment and packaging** | **≈ $330–400** |
-
-**Rough total to launch 5 products: about $800–900**, before shipping, business registration, insurance and any lab challenge test.
-
-**Ingredient cost per unit with these recipes:**
-
-| Product | Ingredient cost per unit |
-|---|---|
-| Shampoo bar | $2.19 |
-| Conditioner bar | $2.73 |
-| Hand wash pouch | $0.46 |
-| Dry shampoo jar | $0.73 |
-| Toilet pods (25) | $1.09 |
-
-Add packaging from [margins.csv](margins.csv) for the full cost.
+| Shampoo bar (95 g) | $2.37 |
+| Conditioner bar (80 g) | $2.84 |
+| Hand wash pouch | $0.47 |
+| Dry shampoo jar | $1.53 (arrowroot costs more than cornstarch) |
+| Toilet pods (25) | $0.95 |
 
 ---
 
 ## Sources (new in this file)
 - **[P1]** School of Natural Skincare, "Solid skincare preservatives": https://www.schoolofnaturalskincare.com/solid-skincare-preservatives/
-- **[P2]** Windy Point Soap Making Supplies, Geogard ECT product page (INCI, 0.6–1.0%, pH 3–8, COSMOS and Ecocert): https://www.windypointsoap.com/products/geogard-ect
-- **[P3]** Formulator Sample Shop, Geogard ECT (2 oz, $8.73 USD): https://www.formulatorsampleshop.com/geogard-ect.html
+- **[P2]** Windy Point Soap Making Supplies, Geogard ECT: https://www.windypointsoap.com/products/geogard-ect
+- **[P3]** Formulator Sample Shop, Geogard ECT: https://www.formulatorsampleshop.com/geogard-ect.html
 - **[P4]** Wholesale Supplies Plus, "What are natural preservatives for cosmetics": https://www.wholesalesuppliesplus.com/blogs/articles/what-are-natural-preservatives-for-cosmetics
-- **Supplier prices:**
-  - Bulk Apothecary product pages for baking soda, citric acid, SCI, CAPB, coconut oil, kaolin, panthenol, cetyl alcohol, and lavender and orange oils
-  - Wholesale Supplies Plus, BTMS-50
-  - All read 14–15 Dec 2026; links are in `margins.csv` notes and `best-sellers-and-margins.md`.
+- **[U8]** Washington Dept. of Ecology, WAC 173-339 adopted rule: https://ecology.wa.gov/adopted-rule-language-wac-173-339-08-28-25
+- **Supplier prices** (read 14–15 Dec 2026):
+  - Bulk Apothecary: baking soda, citric acid, kaolin, SCI, CAPB, coconut oil, mango butter, panthenol, cetyl alcohol, lavender, orange, eucalyptus and peppermint oils
+  - Wholesale Supplies Plus: BTMS-50
