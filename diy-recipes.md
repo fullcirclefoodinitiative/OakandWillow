@@ -54,6 +54,72 @@ Cold-process soap with no superfat, so it cuts grease.
 
 Sift the dry ingredients, add oils, then mist with witch hazel and mix until it holds like wet sand when squeezed [S2]. Press into a silicone mini mould, dry 24 h, store airtight. Use one per bowl, wait 10 min, scrub, flush.
 
+### Descaler toilet pods (our own product, not in their catalog)
+The regular pods are mostly fizz and freshness: their baking soda and citric acid largely cancel each other out. This pod is the deep-clean partner. It is mostly citric acid, which dissolves limescale (calcium deposits) and hard-water rings, with just enough baking soda to fizz the pod apart.
+
+**How it works:** citric acid is strongly acidic (about pH 1.7 in solution) and dissolves calcium limescale [D1]. For light scale, about 2 tablespoons of citric acid in the bowl for 1 hour is enough. Heavy scale takes much more acid and a few hours or overnight [D1]. Each baking-soda molecule uses up some acid as it fizzes (about 0.76 g of citric acid per 1 g of baking soda, from the reaction ratio; my calculation). So the baking soda is kept to 10%, which leaves about 90% of the acid free to work on scale.
+
+**Recipe (one pod = 30 g, about the 2 tbsp dose [D1]; makes 6)**
+| Ingredient | % | Per pod | Per 6-pack |
+|---|---|---|---|
+| Citric acid | 85 | 25.5 g | 153 g |
+| Baking soda | 10 | 3 g | 18 g |
+| Cornstarch | 4 | 1.2 g | 7.2 g |
+| Essential oil (lemon or eucalyptus mint) | 1 | 0.3 g | 1.8 g |
+| Binder mist: 99% isopropyl alcohol (evaporates fully) | as needed | — | — |
+
+Every ingredient except the alcohol mist is already on the starter-line shopping list.
+
+**Why alcohol and not water:** this mix is mostly acid, so water starts the fizz and draws moisture into the pod. Alcohol wets the powder enough to pack, then evaporates without reacting [S2: alcohol dries mixes out; maker convention to use it as a binder for acid-heavy pressings]. If you only have water, use the lightest mist possible and expect some puffing.
+
+**Method**
+1. Work in a dry room. Avoid steamy days.
+2. Wear gloves and goggles. Citric acid causes serious eye irritation [D2].
+3. Sift the citric acid, baking soda and cornstarch together.
+4. Drizzle in the oil and rub it through.
+5. Mist with isopropyl alcohol, a few sprays at a time, mixing between sprays, until a pinch holds its shape when squeezed.
+6. Pack hard into a 30 g silicone mould (a mini-muffin size works). Press each cavity with the back of a spoon.
+7. Leave in the mould 4 hours, unmould, and dry 24–48 hours on a rack, ideally with a fan or dehumidifier running [S2].
+8. Pack straight into an airtight pouch or jar with a food-safe silica desiccant packet.
+
+**Moisture and storage**
+- Citric acid pulls moisture from the air [general]. Damp pods go sticky, puff and lose strength.
+- Keep them tightly closed in a dry place [D2], away from the bathroom's steam until use.
+- Use within about 6 months (maker convention).
+
+**How to use (for the label)**
+1. Drop 1 pod into the toilet bowl, or 2 for heavy scale. Let it fizz.
+2. Brush the solution up over the rings and under the rim.
+3. Leave 1 hour, or overnight for stubborn scale [D1].
+4. Scrub and flush. Repeat for heavy buildup.
+5. For a stronger soak, first pour in about 1 litre of hot water so the acid dissolves faster [D1]. Don't use boiling water on a cold bowl (maker convention: risk of cracking porcelain).
+6. Use every 2–4 weeks in hard-water homes. Use in moderation with septic systems [D1].
+
+**Safety and labelling**
+- **Do not mix with bleach** or bleach-based cleaners. Acid plus bleach releases chlorine gas [D3]. Flush between products.
+- **Signal word "WARNING", causes serious eye irritation** (from the citric acid safety data sheet [D2]).
+- **Wear eye protection.** If it gets in the eyes, rinse with water for at least 15 minutes, remove contact lenses, and get medical advice if irritation continues [D2].
+- **Keep out of reach of children and pets** [D1].
+- **Not for marble, natural stone or enamel bathtubs.** Acids etch them (maker convention).
+- In the US, a household cleaner that is an eye irritant needs the federal hazardous-substance label for household chemicals [general]: signal word, hazard statement, first aid, "Keep out of reach of children", and your name and address. Check the final wording before you sell.
+
+**Cost (ingredient prices from the starter-line list)**
+| Item | Cost |
+|---|---|
+| Citric acid 25.5 g at $2.28/lb | $0.13 |
+| Baking soda, cornstarch, essential oil | about $0.04 |
+| **Ingredients per pod** | **about $0.17** |
+| 6-pack ingredients | about $1.00 |
+| Airtight pouch, desiccant and label (estimate) | about $0.40 |
+| **6-pack total** | **about $1.40** |
+
+There is no equivalent product on their site to price against. At $10 for a 6-pack, gross margin is about 86%, or about 66% after 6 minutes of labour at $20/hr. See `margins.csv`.
+
+**Sources for this recipe**
+- **[D1]** Aroma-Zone, "How to use citric acid to clean your toilet": https://www.aroma-zone.com/en/page/how-to-use-citric-acid-to-clean-your-toilet
+- **[D2]** Citric acid safety data sheet (Sigma-Aldrich, via Gustavus Adolphus College): https://gustavus.edu/chemistry/concertFiles/media/Citric_Acid_SDS.pdf
+- **[D3]** Poison Control (National Capital Poison Center), "Chlorine gas": https://www.poison.org/articles/chlorine-gas
+
 ### Shower steamers (10 pack)
 Same method as the toilet pods, but with more scent: 220 g baking soda, 110 g citric acid (2:1 [S2]), 15 g cornstarch, 10–15 ml eucalyptus and peppermint oil (maker convention, unsourced). Pack firmly into larger moulds. These are not for skin contact, so the higher oil load is fine.
 
