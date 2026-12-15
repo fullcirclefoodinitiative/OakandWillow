@@ -1,6 +1,6 @@
 # DIY recipes inspired by the catalog
 
-Each recipe below is built from the ingredients the product page lists. The brand does not publish its amounts, so the quantities here are **our own starting formulas**, based on common maker ratios. Make a small test batch, adjust, and keep notes.
+Each recipe below is built from the ingredients the product page lists. The brand does not publish its amounts, so the quantities here are starting formulas. They are set inside the ranges published by suppliers and safety sources in [process-guide.md](process-guide.md), and tags like **[S2]** point to the source there. Where no source was found, the recipe says so. Make a small test batch, adjust, and keep a batch log.
 
 Seasonal and "LIMITED EDITION" versions use the same base as the core product with a seasonal fragrance oil swapped in, so they are not repeated.
 
@@ -8,9 +8,15 @@ Seasonal and "LIMITED EDITION" versions use the same base as the core product wi
 
 - **Weigh, don't scoop**, for anything with lye, surfactants, emulsifiers or preservatives. A 0.1 g scale is worth it.
 - **Gear:** gloves, goggles and a dust mask for lye, citric acid, washing soda, SCI and SLSA powders.
-- **Essential oils on skin:** keep leave-on products (butters, oils, balms, lip) at 1% or less; rinse-off (shampoo, scrubs) up to about 2%. Solid perfume is the exception (see its recipe). Cold-pressed lemon and bergamot can cause sun sensitivity on skin; use steam-distilled or "FCF" versions.
-- **Water means preservative.** Anything with water in it that sits in a jar (the leave-in conditioner) needs a broad-spectrum preservative such as Liquid Germall Plus at 0.1–0.5%. Powders and anhydrous bars are much lower risk.
-- **Selling (Canada):** cosmetics need a Health Canada Cosmetic Notification within 10 days of first sale, ingredients labelled in INCI names, and must avoid the Cosmetic Ingredient Hotlist. Medical-sounding claims ("relieves itch", "promotes hair growth", "prevents cavities") turn a product into a natural health product or drug that needs a licence. Insect repellents are pest control products regulated by the PMRA and need registration before sale. Cleaning products fall under the consumer chemical labelling rules. Check the current rules before you sell anything.
+- **Essential oils on skin** [S5]:
+  - Leave-on body products: 1–3%
+  - Face and lips: 0.5–1.2%
+  - Rinse-off and bath products: 2–4%
+  - Sensitive skin: 0.2–1%
+
+  These recipes start at the low end of each range. Solid perfume is the exception (see its recipe). Cold-pressed lemon and bergamot can cause sun sensitivity on skin; use steam-distilled or "FCF" versions.
+- **Water means preservative.** Anything with water in it that sits in a jar (the leave-in conditioner) needs a broad-spectrum preservative such as Liquid Germall Plus at 0.1–0.5%, added at 50 °C or below, working between pH 3 and 8 [S3]. Powders and water-free bars are much lower risk.
+- **Selling (Canada):** cosmetics need a Health Canada Cosmetic Notification within 10 days of first sale [S9]. Ingredients must be labelled by their standard cosmetic (INCI) names, in descending order above 1%, and fragrance allergens named once they pass 0.01% in rinse-off or 0.001% in leave-on products [S8]. Products must also avoid the Cosmetic Ingredient Hotlist. Medical-sounding claims ("relieves itch", "promotes hair growth", "prevents cavities") turn a product into a natural health product or drug that needs a licence. Insect repellents are pest control products regulated by the PMRA and need registration before sale. Cleaning products fall under the consumer chemical labelling rules. Check the current rules before you sell anything.
 
 Supplier starting points in Canada (check current stock and prices yourself): Voyageur Soap & Candle, New Directions Aromatics, Saffire Blue, Windy Point Soap Making Supplies.
 
@@ -26,40 +32,40 @@ Cold-process soap with no superfat, so it cuts grease.
 | Coconut oil (76 °F) | 900 g |
 | Soy wax (container wax) | 100 g |
 | Sodium hydroxide (lye) | 176 g + 6 g extra for the citric acid |
-| Distilled water | 360 g |
+| Distilled water (cool) | 400 g (about a 31% lye solution [S6]) |
 | Citric acid (dissolved in the water before the lye) | 10 g |
 | Essential oil (lemon, orange, or eucalyptus + peppermint) | 25–30 g |
 
-1. Dissolve citric acid in the water, then add lye to the water (never the reverse). Cool to about 40 °C.
-2. Melt coconut oil and soy wax together; cool to about 40 °C.
+1. Dissolve citric acid in the water, then add lye to the water (never the reverse). Cool to about 38 °C [S6].
+2. Melt coconut oil and soy wax together; cool to about 38 °C [S6].
 3. Blend lye solution into oils to light trace, add essential oil, pour into ramekins or a loaf mould.
-4. Unmould after 48 h (ramekins can stay as the vessel). Cure 4 weeks.
+4. Cut or unmould within 2–12 h (ramekins can stay as the vessel). Cure at least 4 weeks; the sourced coconut recipe cures 10 weeks [S6]. Do a zap test at 48 h [S6].
 
-**Run these numbers through a lye calculator (SoapCalc or Soapee) before mixing.** Coconut oil at 0–1% superfat is a cleaning soap and is too drying for skin.
+**Run these numbers through a lye calculator (SoapCalc or Soapee) before mixing.** This recipe uses a 1% superfat on purpose, for dishes (maker convention, unsourced). For skin, coconut oil soap needs about 20% superfat [S6].
 
 ### Toilet cleaning pods (about 50 pods)
 | Ingredient | Amount |
 |---|---|
-| Baking soda | 2 cups (440 g) |
-| Citric acid | 1/2 cup (100 g) |
-| Cornstarch | 2 tbsp |
+| Baking soda | 440 g |
+| Citric acid | 220 g (2:1 ratio [S2]) |
+| Cornstarch | 15 g (slows the fizz [S2]; leave out for faster pods) |
 | Essential oil | 1–2 tsp (tea tree, lemon, eucalyptus) |
 | Water or witch hazel | in a spray bottle |
 
-Whisk the dry ingredients, add oils, then mist and mix until it holds like wet sand. Press into a silicone mini mould, dry 24 h, store airtight. Use one per bowl, wait 10 min, scrub, flush.
+Sift the dry ingredients, add oils, then mist with witch hazel and mix until it holds like wet sand when squeezed [S2]. Press into a silicone mini mould, dry 24 h, store airtight. Use one per bowl, wait 10 min, scrub, flush.
 
 ### Shower steamers (10 pack)
-Same method as the toilet pods, but with more scent: 1 cup baking soda, 1/2 cup citric acid, 2 tbsp cornstarch, 2–3 tsp eucalyptus and peppermint oil. Pack firmly into larger moulds. These are not for skin contact, so the higher oil load is fine.
+Same method as the toilet pods, but with more scent: 220 g baking soda, 110 g citric acid (2:1 [S2]), 15 g cornstarch, 10–15 ml eucalyptus and peppermint oil (maker convention, unsourced). Pack firmly into larger moulds. These are not for skin contact, so the higher oil load is fine.
 
 ### Multi-purpose spray tablets (about 8 tablets)
 | Ingredient | Amount |
 |---|---|
-| Baking soda | 1 cup |
-| Citric acid | 1/2 cup |
+| Baking soda | 220 g |
+| Citric acid | 110 g (2:1 [S2]) |
 | Liquid castile soap | 1 tbsp |
 | Essential oil | 30 drops (optional) |
 
-Rub castile into the baking soda until evenly damp, then add citric acid and oil. Pack into an ice-cube tray, dry overnight. One tablet per 500 ml warm water. It is a cleaner, not a disinfectant; use vinegar or alcohol separately where you need to disinfect, and never mix cleaners with bleach.
+Rub castile into the baking soda until evenly damp and let it dry, then add citric acid and oil. Acid splits soap, so keep the two apart until the mix is dry (see process guide section 3). Pack into an ice-cube tray, dry overnight. One tablet per 500 ml warm water. It is a cleaner, not a disinfectant; use vinegar or alcohol separately where you need to disinfect, and never mix cleaners with bleach.
 
 ### Laundry powder (about 30 loads)
 | Ingredient | Amount |
@@ -94,19 +100,19 @@ A syndet bar, not soap, so it is gentle and pH-balanced.
 
 | Phase | Ingredient | % | for 1,000 g |
 |---|---|---|---|
-| A | Sodium cocoyl isethionate (SCI) | 56 | 560 g |
-| A | Cocamidopropyl betaine | 15 | 150 g |
+| A | Sodium cocoyl isethionate (SCI) | 54 | 540 g |
+| A | Cocamidopropyl betaine | 20 | 200 g |
 | A | BTMS-50 | 8 | 80 g |
-| A | Cetyl alcohol | 6 | 60 g |
-| A | Coconut oil | 7 | 70 g |
+| A | Cetyl alcohol | 5 | 50 g |
+| A | Coconut oil | 6 | 60 g |
 | B | Silk amino acids | 1 | 10 g |
 | B | Panthenol | 2 | 20 g |
 | B | Hydrolyzed oat protein | 2 | 20 g |
 | B | Liquid Germall Plus | 0.5 | 5 g |
-| B | Essential oil | 2 | 20 g |
+| B | Essential oil | 1 | 10 g |
 | B | Mica | 0.5 | 5 g |
 
-Heat phase A in a double boiler to about 75 °C and stir into a dough. Remove from heat, cool to about 50 °C, knead in phase B. Press firmly into moulds, let set 24 h, cure 1 week. Wear a mask when handling SCI powder.
+Betaine at 20% and fragrance at 1% follow the supplier formula, which has about 65% solid surfactant [S7]. Heat phase A in a double boiler to about 75 °C so the BTMS and cetyl alcohol melt, and stir into a dough. Remove from heat and cool to 50 °C or below before kneading in phase B; the preservative must not go in hotter [S3]. Press firmly into moulds, freeze 1–2 h, unmould, and leave out overnight to harden [S7]. Wear a mask when handling SCI powder.
 
 ### Solid conditioner bar (about 12 bars of 80 g)
 | Ingredient | % |
@@ -122,7 +128,7 @@ Heat phase A in a double boiler to about 75 °C and stir into a dough. Remove fr
 | Essential oil | 2 |
 | Mica | 0.5 |
 
-Melt BTMS, cetyl, butter and oils to about 75 °C. Cool to 55 °C, stir in the rest, pour, set in the fridge. Low melt point: keep out of the shower stream.
+Melt BTMS, cetyl, butter and oils to about 75 °C. Cool to 50 °C or below [S3], stir in the rest, pour, set in the fridge. Aim for a bar pH of 4.0–5.0 [S4]. Fragrance at 2% sits in the rinse-off range of 2–4% [S5]. Low melt point: keep out of the shower stream.
 
 ### Leave-in conditioner concentrate (4 oz jar)
 An emulsion with water, so the preservative is required.
@@ -139,7 +145,7 @@ An emulsion with water, so the preservative is required.
 | C | Liquid Germall Plus | 0.5 |
 | C | Essential oil | 1 |
 
-Heat A and B separately to 70–75 °C, hold 20 min, pour B into A and stick-blend 2 min. Stir while cooling, add C under 45 °C. To use: 2–6 tsp whisked into hot water in a spray bottle, or neat as a 5–10 min mask.
+Heat A and B separately to 70–75 °C, hold 20 min (maker convention), pour B into A and stick-blend 2 min. Stir while cooling, add C at 50 °C or below; the preservative is required here [S3]. Essential oil at 1% is inside the leave-on range of 1–3% [S5]. Date each batch and watch it for mould. To use: 2–6 tsp whisked into hot water in a spray bottle, or neat as a 5–10 min mask.
 
 ### Dry shampoo (6 oz jar)
 1/2 cup arrowroot, 1/4 cup kaolin clay, 1/4 cup cornstarch, 10–15 drops essential oil. Add 1–3 tbsp cocoa powder for brown hair or activated charcoal for black hair. Apply with a powder sprayer or makeup brush.
@@ -152,13 +158,13 @@ Heat A and B separately to 70–75 °C, hold 20 min, pour B into A and stick-ble
 ## Body care
 
 ### Body butter (170 g jar)
-68 g mango butter, 60 g shea butter, 25 g grapeseed oil, 15 g olive oil, 1.5 g essential oil (about 1%), a pinch of mica. Melt butters and oils, chill until just firming at the edges (about 30 min in the fridge), whip 5 min until fluffy, add oil and mica, whip again, jar.
+68 g mango butter, 60 g shea butter, 25 g grapeseed oil, 15 g olive oil, 1.7 g essential oil (1%, low end of leave-on [S5]), a pinch of mica. Melt butters and oils in a true double boiler. Freeze 10–20 min until almost solid, then whip 15–25 min [S10]; add oil and mica near the end. Fast cooling is what stops graininess [S10].
 
 ### Body oil (60 ml)
-30 ml grapeseed, 12 ml jojoba, 10 ml avocado, 6 ml olive, 0.6 ml (about 12 drops) vitamin E, 12 drops essential oil. Shake in an amber dropper bottle.
+30 ml grapeseed, 12 ml jojoba, 10 ml avocado, 6 ml olive, 0.6 ml vitamin E, 0.6 ml essential oil (1%, leave-on range 1–3% [S5]). Shake in an amber dropper bottle.
 
 ### Sugar scrub (210 g)
-125 g sugar, 38 g grapeseed oil, 25 g coconut oil (softened), 20 g olive oil, 2 g essential oil, pinch of mica. Stir oils together, then sugar. Keep water out of the jar (use a spoon applicator).
+125 g sugar, 38 g grapeseed oil, 25 g coconut oil (softened), 20 g olive oil, 2–4 g essential oil (1–2%; rinse-off range 2–4% [S5]), pinch of mica. Stir oils together, then sugar. Keep water out of the jar (use a spoon applicator).
 
 ### Bath salts (350 g)
 330 g Epsom salt, 7 g citric acid, 10 g melted coconut oil, 3 g essential oil. Mix the oil into the coconut oil first so it disperses, then toss through the salt. 1/4–1/2 cup per bath. Optional dried botanicals for looks (they will need to be scooped from the tub).
@@ -170,12 +176,12 @@ Heat A and B separately to 70–75 °C, hold 20 min, pour B into A and stick-ble
 | Citric acid | 100 g |
 | Epsom salt | 50 g |
 | Cornstarch | 50 g |
-| Coconut oil, melted | 20 g |
-| Essential oil | 4 g |
-| Lake colour | to shade |
+| Coconut oil, melted | 12 g (about 0.5 oz per lb [S2]) |
+| Essential oil | 4–8 g (1–2% of the batch; bath products count as rinse-off, 2–4% [S5]) |
+| Lake colour | start at 1/8 tsp per lb [S2] |
 | Witch hazel | spritz |
 
-Sift dries, rub in oils and colour, spritz until it holds when squeezed. Pack a two-part mould with botanicals in the bottom, press, unmould after 2 min, dry 24 h. Copy the brand's trick of a different look per scent (ombre, two-tone, undyed with dried mint).
+Sift dries, rub in oils and colour by hand, spritz with witch hazel (not water) until it holds when squeezed [S2]. Pack a two-part mould with botanicals in the bottom, press firmly, leave at least 4 h before unmoulding, then dry in a low-humidity room [S2]. Cornstarch softens the fizz; drop it if the fizz is weak [S2]. Use within 3–6 months [S2]. Copy the brand's trick of a different look per scent (ombre, two-tone, undyed with dried mint).
 
 ### Soap bars and soap buttons (melt and pour)
 The listed ingredients are a standard **shea melt-and-pour base**, so these are not made from scratch. Cut base into cubes, melt in 30 s bursts, add 1–2% essential oil and a little mica, pour into flower moulds (bars) or tiny round moulds of 1–2 g (buttons), spritz with alcohol to remove bubbles. Wrap bars quickly, since glycerin soap sweats. Save the offcuts for scrap bags hung in a sisal pouch.
@@ -197,13 +203,13 @@ Wear a mask. Mix powders, then drizzle in betaine and glycerin and rub through. 
 30 g coconut oil, 25 g avocado oil, 25 g beeswax. Melt, pour into tins, let set. For a softer feel, drop beeswax to 20 g.
 
 ### Solid perfume (about 6 small tins)
-10 g beeswax, 12 g grapeseed oil, 3 g essential oil (about 12%; IFRA limits apply, especially for citrus and some florals). Melt wax and oil, cool slightly, stir in scent, pour into small tins.
+10 g beeswax, 12 g grapeseed oil, 3 g essential oil (about 12%). This is a fragrance product, so it sits above the skin-care ranges in [S5] (maker convention, unsourced). IFRA limits apply, especially for citrus and some florals. If you sell it, fragrance allergens must be named on the label [S8]. Melt wax and oil, cool slightly, stir in scent, pour into small tins.
 
 ### Itch balm (2 oz tin)
-11 g beeswax, 44 g olive oil (optionally infused with plantain or calendula), 0.5 g each of camphor, eucalyptus and tea tree oil (about 2.5% total). Melt, cool slightly, add oils, pour. Not for children under 2. Selling with itch-relief claims needs an NPN from Health Canada.
+11 g beeswax, 44 g olive oil (1:4 wax to oil, maker convention; optionally infused with plantain or calendula), 0.5 g each of camphor, eucalyptus and tea tree oil (about 2.5% total, within the 2–10% range for short-term targeted use [S5]). Melt, cool slightly, add oils, pour. Not for children under 2. Selling with itch-relief claims needs an NPN from Health Canada.
 
 ### Outdoor "buzz off" spray (100 ml, personal use)
-55 ml distilled water, 40 ml high-proof alcohol or witch hazel, 2 ml citronella, 1 ml lavender, 1 ml rosemary. Shake well. Essential-oil sprays wear off fast, so reapply often. **Selling any insect repellent in Canada requires PMRA registration.**
+57 ml distilled water, 40 ml high-proof alcohol or witch hazel, 1.5 ml citronella, 0.75 ml lavender, 0.75 ml rosemary (3% total, the top of the leave-on range [S5]). Mix the oils into the alcohol before adding water. Shake well. Essential-oil sprays wear off fast, so reapply often. **Selling any insect repellent in Canada requires PMRA registration.**
 
 ### Toothpaste and mouthwash tablets (personal use)
 These are hard to match at home without a tablet press, and oral products have their own rules. A simple personal-use version: 50 g powdered xylitol, 25 g calcium carbonate, 10 g baking soda, 10 g nano-hydroxyapatite, 3 g melted coconut oil, 1 g peppermint oil. Mix, mist lightly with water, press into a 1/4 tsp measure, tap out, dry overnight. **Xylitol is toxic to dogs**; store securely. For mouthwash, add a pinch more peppermint and spearmint and 1 g aloe powder.
@@ -213,7 +219,7 @@ These are hard to match at home without a tablet press, and oral products have t
 ## Candles and scent
 
 ### Soy candle (8 oz jar, about 50 h)
-200 g container soy wax, 12–16 g essential oil (6–8%), a pre-tabbed cotton wick sized for the jar diameter. Melt wax to 85 °C, add oil, stir 2 min, pour at 55 °C. Cure 1–2 weeks before burning. Keep dried botanicals at the outer edge, well away from the wick, because they can catch fire. For citronella candles, use citronella plus lavender.
+200 g container soy wax such as 464, 12–16 g essential oil (6–8%; container maximum is 10% [S1]), a pre-tabbed cotton wick sized for the jar diameter. Melt wax to 85 °C, add oil, stir 2 min, pour at about 57 °C, cure 2 weeks [S1]. Stay at or under 10% scent for containers [S1]. Pick the wick from the wax maker's wick guide and burn-test it [S1]. Keep dried botanicals at the outer edge, well away from the wick, because they can catch fire. For citronella candles, use citronella plus lavender.
 
 ### Beeswax birthday candles (12)
 Melt pure beeswax in a tall narrow tin to about 70 °C. Dip a doubled length of thin cotton wick, pull out, let it set 30 s, repeat 15–20 times, then cut apart and trim.

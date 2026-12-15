@@ -6,6 +6,7 @@ Research on the Canadian zero-waste brand at oakandwillow.store, for designing o
 |---|---|
 | [catalog.csv](catalog.csv) | All 133 products in the shop: category, type (made in-house, sourced tool, digital, service), starting price in CAD, size, listed ingredients or materials, a short summary in our words, and the product link. Opens in Excel or Google Sheets. |
 | [diy-recipes.md](diy-recipes.md) | Starting recipes for each of the 51 products the brand makes itself, built from its listed ingredients, plus safety and Canadian selling notes. |
+| [process-guide.md](process-guide.md) | What makes each product family work: published ratios, temperatures, preservative and scent limits, common failures and fixes, testing, and Canadian labelling rules, each tied to a supplier or regulator source. |
 | [brand-style-notes.md](brand-style-notes.md) | How the brand's range, scents, pricing, packaging and voice work, and where a new line could stand apart. |
 
 ## Notes on the data
@@ -16,4 +17,4 @@ Research on the Canadian zero-waste brand at oakandwillow.store, for designing o
 - Seasonal versions' lists leave out the fragrance oil entirely.
 - Seasonal and "LIMITED EDITION" items share the core product's base with a seasonal fragrance oil.
 - Descriptions are summarised, not copied. Their brand name, artwork, product names and photos are theirs; use your own for anything you sell.
-- The recipes are our own estimates. The brand does not publish its amounts.
+- The brand does not publish amounts. Recipe quantities are set inside the sourced ranges in process-guide.md, and anything without a source is marked as unsourced maker convention.
