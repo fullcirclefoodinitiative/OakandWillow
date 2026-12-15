@@ -320,6 +320,26 @@ This covers every ingredient that appears in the brand's ingredient lists in [ca
 
 ---
 
+## 13. US and California status (summary)
+
+All the detail and sources are in [us-compliance.md](us-compliance.md).
+
+| Ingredient | Allowed in US cosmetics? | California | Other states | Worth using? |
+|---|---|---|---|---|
+| Germall Plus (diazolidinyl urea, IPBC, propylene glycol) | Yes | Allowed. California bans formaldehyde itself and quaternium-15, not diazolidinyl urea. | **Washington bans diazolidinyl urea and 24 other releasers from Jan 1, 2027** | No, for a clean brand. Skip it in water-free bars; use phenoxyethanol + ethylhexylglycerin in the leave-in. |
+| Sodium laureth sulfate, propylene glycol (soap base) | Yes | Allowed | Allowed | Optional. Choose a base without them. |
+| Palm-derived soaps and acids | Yes | Allowed | Allowed | Prefer RSPO-certified or palm-free. |
+| Titanium dioxide | Yes (approved colour) | Prop 65 lists it only as breathable loose powder | Allowed | Fine in bars, not in loose powders. |
+| Lake colours, mica | Only if each colour is FDA-approved for that use | Allowed | Allowed | Ask the supplier for FDA status; synthetic mica is fine. |
+| Nano hydroxyapatite, xylitol | Yes, as cosmetic ingredients; no cavity or enamel claims | Allowed | Allowed | Yes, with a dog warning for xylitol. Note that oral products cancel the MoCRA small-business exemption. |
+| Camphor | Yes | Allowed | Allowed | Fine, but "itch relief" makes the balm an OTC drug. |
+| Citronella, rosemary oil (bug spray) | Allowed in a minimum-risk pesticide | **State registration needed for skin products over 1% citronella** | Varies | Only with registration, or drop the bug claims. |
+| Lavender oil (bug spray) | **Not allowed** as a minimum-risk pesticide active ingredient | — | — | Not in a bug spray that makes repellent claims. |
+| Essential oils (general) | Yes | Fragrance allergen reporting to the state | Allowed | Yes. Track allergens. |
+| Everything else in this glossary | Yes | Allowed (none is on California's 2025 or 2027 banned lists) | Allowed | Yes |
+
+---
+
 ## Sources
 - **[G1]** MakingCosmetics, Sodium Cocoyl Isethionate fact sheet: https://makingcosmetics.com/on/demandware.static/-/Sites-makingcosmetics-master/default/dw522addfa/fact-sheets/fact-sheet-sodium-cocoyl-isethionate.pdf
 - **[G2]** Ashland, Liquid Germall Plus preservative product page: https://ashland.com/industries/personal-and-home-care/skin-and-sun-care/liquid-germall-preservative
