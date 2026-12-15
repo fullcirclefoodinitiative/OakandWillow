@@ -11,7 +11,9 @@ Research on the Canadian zero-waste brand at oakandwillow.store, for designing o
 ## Notes on the data
 - Collected 14–15 December 2026 from the shop pages and the product sitemap. Some pages were read from cached copies up to about 7 weeks old; seasonal scents and prices change often.
 - Prices are the "From" price shown on the site (smallest size, usually marked as sale). Per-scent and per-size prices are only visible in the site's drop-downs, which we could not read.
-- Ingredient lists for sourced tools are inferred from the product name where the page gave none (marked "not captured").
+- `ingredients_exactly_as_listed_on_site` is copied word for word in the site's order, typos included. `ingredient_source` says whether the site gives a list, only names materials in the description, or gives nothing. 17 sourced tools and vessels were not checked because the fetch limit was reached.
+- `ingredient_order_rule` explains whether order is meaningful: Canadian cosmetic labels must be in descending order (ingredients under 1% and colourants can go last in any order), but cleaning products, candles and bug sprays have no such rule, and the website text is not the legal label. `order_check` flags lists where the order clearly is not by amount (for example the leave-in conditioner lists water 5th).
+- Seasonal versions' lists leave out the fragrance oil entirely.
 - Seasonal and "LIMITED EDITION" items share the core product's base with a seasonal fragrance oil.
 - Descriptions are summarised, not copied. Their brand name, artwork, product names and photos are theirs; use your own for anything you sell.
 - The recipes are our own estimates. The brand does not publish its amounts.
