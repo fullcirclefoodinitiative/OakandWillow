@@ -113,7 +113,7 @@ Every ingredient except the alcohol mist is already on the starter-line shopping
 | Airtight pouch, desiccant and label (estimate) | about $0.40 |
 | **6-pack total** | **about $1.40** |
 
-There is no equivalent product on their site to price against. At $10 for a 6-pack, gross margin is about 86%, or about 66% after 6 minutes of labour at $20/hr. See `margins.csv`.
+There is no equivalent product on their site to price against. At $10 for a 6-pack, gross margin is about 86%, or about 61% after 6 minutes of labour at $25/hr. See `margins.csv`.
 
 **Sources for this recipe**
 - **[D1]** Aroma-Zone, "How to use citric acid to clean your toilet": https://www.aroma-zone.com/en/page/how-to-use-citric-acid-to-clean-your-toilet
