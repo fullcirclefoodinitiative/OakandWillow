@@ -10,6 +10,7 @@ Research on the Canadian zero-waste brand at oakandwillow.store, for designing o
 | [ingredient-glossary.md](ingredient-glossary.md) | Plain-English guide to every ingredient in the catalog: what it is, its job, typical amounts, which products use it, and safety notes. |
 | [us-compliance.md](us-compliance.md) | Which ingredients are allowed in the US and California, Washington's 2027 formaldehyde-releaser ban, MoCRA registration and labelling, bug-spray and toothpaste rules, and cleaner swaps. |
 | [margins.csv](margins.csv) and [best-sellers-and-margins.md](best-sellers-and-margins.md) | Estimated cost per unit, gross margin and margin after labour for 29 in-house products, best-seller signals from the site, and a ranked list of where to start. |
+| [starter-line.md](starter-line.md) | A 5-product starter line (shampoo bar, conditioner bar, hand-wash concentrate, dry shampoo, toilet pods) built from 14 shared ingredients, with final recipes, a Germall-free preservative choice, one shopping list and start-up costs. |
 | [brand-style-notes.md](brand-style-notes.md) | How the brand's range, scents, pricing, packaging and voice work, and where a new line could stand apart. |
 
 ## Notes on the data
